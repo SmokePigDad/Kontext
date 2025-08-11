@@ -1,0 +1,10 @@
+{
+  "env": {
+    "POLLINATIONS_API_KEY": "@pollinations-api-key"
+  },
+  "build": {
+    "env": {
+      "POLLINATIONS_API_KEY": "@pollinations-api-key"
+    }
+  }
+}
